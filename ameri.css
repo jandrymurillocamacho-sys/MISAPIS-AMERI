@@ -1,0 +1,33 @@
+body { font-family: Arial, sans-serif; background:#fafafa; margin:0; }
+
+header {
+  background:#fff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  border-bottom:2px solid #eee;
+}
+
+#buscador { padding:8px; width:200px; border:1px solid #ccc; border-radius:5px; }
+
+#btn-agregar {
+  background:#222; color:#fff;
+  border:none; padding:10px 15px;
+  border-radius:5px; cursor:pointer;
+}
+
+.productos-layout { display:flex; flex-wrap:wrap; gap:20px; padding:30px; }
+
+.card {
+  background:white; width:230px; padding:15px;
+  border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img { width:100%; border-radius:6px; }
+
+.btn-carrito { background:#000; color:white; padding:8px; width:100%; border:none; border-radius:5px; cursor:pointer; }
+
+.btn-eliminar { background:#b00; color:white; padding:8px; width:100%; border:none; border-radius:5px; margin-top:6px; cursor:pointer; }
+
+.oculto{ display:none; }

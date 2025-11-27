@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ameri Clothing</title>
+    <link rel="stylesheet" href="ameri.css">
+</head>
+<body>
+
+<header>
+    <h1>👕 AMERI ROPA</h1>
+    <input type="text" id="buscador" placeholder="Buscar prenda...">
+    <button id="btn-agregar">➕ Agregar Prenda</button>
+</header>
+
+<section id="formulario-section" class="oculto">
+    <form id="form-ameri">
+        <h2>Nueva Prenda</h2>
+        <input type="text" id="img" placeholder="URL Imagen" required>
+        <input type="text" id="producto" placeholder="Nombre Prenda" required>
+        <input type="number" id="precio" placeholder="Precio" required>
+        <input type="number" id="stock" placeholder="Stock" required>
+        <button type="submit" class="btn-guardar">💾 Guardar</button>
+        <button type="button" id="btn-cerrar-form">Cancelar</button>
+    </form>
+</section>
+
+<main>
+   <div id="lista-productos" class="productos-layout"></div>
+</main>
+
+<script src="ameri.js"></script>
+</body>
+</html>
